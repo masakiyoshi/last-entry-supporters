@@ -815,7 +815,7 @@
         {
             "id": "le_31a3520e61ea32cf41fac77d",
             "french": "Un analgésique opioïde de synthèse extrêmement puissant jusqu'à 50 à 100 fois plus puissant que la morphine\nVous recevrez moins de dégats pendant un moment.\n/!\\ Vendu en toute illégalité par la société /!\\\n[-50% de dégats 20 secondes]",
-            "translation": "モルヒネの50～100倍もの効力を持つ、極めて強力な合成オピオイド系鎮痛薬\nしばらくの間、受けるダメージが軽減されます。\n/!\\ 同社による完全に違法な販売 /!\\\n[-ダメージ50％ 20秒間]",
+            "translation": "モルヒネの50～100倍もの効力を持つ、極めて強力な合成オピオイド系鎮痛薬。\nしばらくの間、受けるダメージが軽減されます。\n/!\\ 同社による完全に違法な販売 /!\\\n[-ダメージ50％ 20秒間]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "31a3520e61ea32cf41fac77de8afa2958b419e39d0f12173fbfb7f9476549a38",
@@ -945,7 +945,7 @@
         {
             "id": "le_9b7a248ca3a22795aadad960",
             "french": "Leche botte",
-            "translation": "レチェ・ボッテ",
+            "translation": "ゴマ擦り",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "9b7a248ca3a22795aadad9609252c249a9be072965375f1d33bb67aa4ea3bdd3",
@@ -1145,7 +1145,7 @@
         {
             "id": "le_a1fb72abe992f4260b654d7f",
             "french": "Bravo !\nA force de prendre des coups tu es devenu plus résistant \n[HP +10]",
-            "translation": "よくやった！\n何度も打撃を受けてきたおかげで、君はより強靭になった \n[HP + 10]",
+            "translation": "よく頑張った。\n何度も打撃を受けてきたおかげで、君はより\n強靭になったぞ。\n[HP + 10]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "a1fb72abe992f4260b654d7fe503f56323e00b84e96023a48b52003e44fb2081",
@@ -1155,7 +1155,7 @@
         {
             "id": "le_8430ba08b6b8ce6b09d49cea",
             "french": "Vous avez suivis des tutos sur internet pour devenir plus fort.\nVous faites plus de bruit à cause de vos gros muscles.\n[Force +0.1]\n[Furtivité -0.2]",
-            "translation": "インターネット上のチュートリアルを見て、もっと強くなるために練習してきた。\n筋肉の発達によって、より大きな音を立てているのです。\n[力 + 0.1]\n[ステルス - 0.2]",
+            "translation": "インターネット上のチュートリアルを見て、\nもっと強くなるために練習してきた。\n[力 + 0.1] [ステルス - 0.2]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "8430ba08b6b8ce6b09d49cea1238cf5dea89ec2956fc0e3458e8b0af3e3bd1d6",
@@ -1165,7 +1165,7 @@
         {
             "id": "le_37afd97c267d4cee181c4a5d",
             "french": "Vous êtes le plus rapide pour quitter l'entreprise le soir et c'est déjà bien.\n[Vitesse +0.1]",
-            "translation": "君は定時退勤を徹底しているが、それだけでも十分素晴らしいことだ。\n[速度 + 0.1]",
+            "translation": "君は定時退勤を徹底しているが、\nそれだけでも十分素晴らしいことだ。\n[速度 + 0.1]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "37afd97c267d4cee181c4a5ddb91da230c586d3b061ecd4fe9900c348a6da75e",
@@ -1175,7 +1175,7 @@
         {
             "id": "le_68c3483726868ddaf20811e8",
             "french": "Tu es nouveau dans l'entreprise et depuis la peur de retrouver un monstre sous ton lit est de plus en plus grande.\nVous savez vous faire tout petit\n[Furtivité +0.1]",
-            "translation": "あなたはこの会社に新しく入ったばかりで、ベッドの下に怪物がいるのではないかという恐怖が日に日に強まっている。\nあなたはうまく身を潜めるのが上手ですね\n[ステルス + 0.1]",
+            "translation": "あなたはこの会社に新しく入ったばかりで、\nベッドの下に怪物がいるのではないか\nという恐怖が日に日に強まっている。\n君は隠れるのが上手いね。\n[ステルス + 0.1]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "68c3483726868ddaf20811e86994e2ea8ef4e481f1edb98d340d1e4a08191831",
@@ -1185,7 +1185,7 @@
         {
             "id": "le_21974ec796a873bff371098e",
             "french": "Avec cette bonne tête vous faites bonne impréssion le patron vous aime bien et vous paye plus que les autres mais chut...\n[Credit +0.2]",
-            "translation": "その好印象のおかげで、上司にも気に入られて、他の人より給料も高くもらっているけど、内緒だよ……\n[クレジット + 0.2]",
+            "translation": "その好印象のおかげで、上司にも気に入られて、\n他の人より給料も高くもらっているけど、\n内緒だよ……\n[クレジット + 0.2]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "21974ec796a873bff371098e8367c12a32cf0aac8968ded282de58d834239937",
@@ -1215,7 +1215,7 @@
         {
             "id": "le_b6c3baea14202fceadba35ee",
             "french": "Powaaa tu es encore pris des muscle depuis notre dernière rencontre\nc'est quoi ton secret ?\n[Force +0.3]\n[Furtivité -0.2]",
-            "translation": "うわぁ～、前回会った時よりまた筋肉がついたね\nその秘訣は何？\n[力 + 0.3]\n[ステルス - 0.2]",
+            "translation": "うわ、前見た時よりもまた筋肉がついたね。\nその秘訣は何だい？\n[力 + 0.3] [ステルス - 0.2]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "b6c3baea14202fceadba35ee751193322894504370710cd9a8f63698934c4354",
@@ -1225,7 +1225,7 @@
         {
             "id": "le_a858404c6c5c222b724a8647",
             "french": "Toujours préssé tu devrais te calmer un peu tu risque de te blésser\n[Vitesse +0.3]\n[HP -15]",
-            "translation": "いつも慌てているね。もう少し落ち着かないと、怪我をするかもしれないよ。\n[速度 + 0.3]\n[HP - 15]",
+            "translation": "いつも慌てているね。もう少し落ち着かないと、\n怪我をするかもしれないよ。\n[速度 + 0.3] [HP - 15]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "a858404c6c5c222b724a86470409cb469afd96fa2109e92ecdf134c816cb302d",
@@ -1245,7 +1245,7 @@
         {
             "id": "le_8d82290e38450ef9e493979b",
             "french": "Encore en train de faire le lèche botte pour recevoir un plus gros salaire que tes collègue ?\nEt bah tu as raison !\n[Credit + 0.4]",
-            "translation": "まだ同僚より高い給料をもらおうと、へつらっているのか？\nそりゃあ、その通りだね！\n[クレジット + 0.4]",
+            "translation": "同僚より高い給料をもらおうと、\nまだ媚びへつらっているのか？\n「あぁ、そうさ！」\n[クレジット + 0.4]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "8d82290e38450ef9e493979b7e671f257b673f0d6b1fcdf2f590fd95da655381",
@@ -1255,7 +1255,7 @@
         {
             "id": "le_71a1a30f94f8311cfaf31530",
             "french": "Tu aurais pu travailler dans les bureaux de la société au lieu de partir sur le terrain\n[XP +0.3]\n[HP -5]",
-            "translation": "現場に出向く代わりに、会社のオフィスで仕事をすることもできたはずだ\n[XP + 0.3]\n[HP - 5]",
+            "translation": "現場に出向く代わりに、会社のオフィスで仕事をすることもできたはずだ。\n[XP + 0.3] [HP - 5]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "71a1a30f94f8311cfaf31530ba50956c91f487b73ee4e0be96e99d1acce8754a",
@@ -1265,7 +1265,7 @@
         {
             "id": "le_75cf7196933fcaaf13212860",
             "french": "Tu es très sensible au bruit des slashers\n[Compétence: Detection]\n[HP+5]\n[Vitesse -0.1]",
-            "translation": "君はスラッシャーの物音にとても敏感だね\n[スキル：検出]\n[HP+5]\n[速度 - 0.1]",
+            "translation": "君はスラッシャーの物音にとても敏感だね。\n[スキル：検出]\n[HP+5] [速度 - 0.1]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "75cf7196933fcaaf13212860d9598fbd3d96f9ff3cb2763fff7b13f37e7d9ed9",
@@ -1275,7 +1275,7 @@
         {
             "id": "le_ab6b0d4ad950100ae4aab2da",
             "french": "Tu es vraiment un Gigachad une force pareil c'est pas humain\n[Force +0.5}\n[Furtivité -0.1]",
-            "translation": "君は本当にギガチャドだね。あんな強さは人間離れしてるよ\n[力 + 0.5}\n[ステルス - 0.1]",
+            "translation": "君は本当にギガチャドだね。\nもはや人間離れしてるよ。\n[力 + 0.5] [ステルス - 0.1]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "ab6b0d4ad950100ae4aab2daca40da4e0b845b83eb5d6272faba8fe04d45201d",
@@ -1285,7 +1285,7 @@
         {
             "id": "le_0b8dd5bc1c4de6e729553773",
             "french": "Fin de mission!\nPas le temps il faut rentrer à la maison !\n[Compétence: Vitesse +0.8 une fois les objectif accomplis]",
-            "translation": "任務完了！\n時間がない、家に帰らなきゃ！\n[スキル：目標達成後、スピード + 0.8]",
+            "translation": "任務完了！時間がない、早く帰らなきゃ！\n[スキル：目標達成後、スピード + 0.8]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "0b8dd5bc1c4de6e729553773506eabb32ea6e6d3d4eb1b29375b90768db69600",
@@ -1295,7 +1295,7 @@
         {
             "id": "le_c81275c633ce7bcd6c7bd83c",
             "french": "Ne bouge plus d'un poil !\n[Compétence: Ne pas bouger augmente la furtivité de 0.6]",
-            "translation": "微動だにしないで！\n[スキル：じっとしていると、ステルス値が0.6上昇する]",
+            "translation": "動かないで！微動だにしないで！\n[スキル：静止中、ステルス値が0.6上昇]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "c81275c633ce7bcd6c7bd83c5a2a934691ff4284ad6ed17cb56c20cd8eddba97",
@@ -1305,7 +1305,7 @@
         {
             "id": "le_e8d7500867da630eeb5808a9",
             "french": "Tu te fais toujours acheté par le chef pour faire le salle boulot au détriment de tes conaissance\n[Credit: +1]\n[XP: -1]",
-            "translation": "君は相変わらず、上司に買収されて、自分の知識を犠牲にして雑用をこなさせられているんだな\n[クレジット：+1]\n[XP: -1]",
+            "translation": "君は相変わらず、上司に買収されて、自分の知識を\n犠牲にして雑用をさせられているんだな。\n[クレジット：+1] [XP: -1]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "e8d7500867da630eeb5808a9a8044476bd82ef5bc0c0a1419c85876a235498da",
@@ -1315,7 +1315,7 @@
         {
             "id": "le_2b16d98c74ba8755fd482505",
             "french": "Ok toi t'es un vrai chef tu travail beaucoup mais tu es pas foutu de te payer toi même...\nTu es pas très apte au terrain.\n[Credit: -1]\n[XP: +1]\n[HP -30]\n[Vitesse -0.1]",
-            "translation": "「おい、お前は正真正銘のボスなのに、たくさん働いているくせに、自分への給料すら払えないなんて……」\n君は現場向きじゃないな。\n[クレジット：-1]\n[XP: +1]\n[HP - 30]\n[速度 - 0.1]",
+            "translation": "「お前は正真正銘のボスで、よく働いているくせに、\n自分への給料すら払えないなんて……」\n君は現場向きじゃないな。\n[クレジット：-1] [XP: +1]\n[HP - 30] [速度 - 0.1]",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "2b16d98c74ba8755fd482505ba74764e4b849531a6b7bca0e35c5ea6118afd0a",
@@ -1565,7 +1565,7 @@
         {
             "id": "le_65eb08bfb1479d7feffb62a5",
             "french": "Free Huggy",
-            "translation": "フリー・ハギー",
+            "translation": "FREE HUGGY",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "65eb08bfb1479d7feffb62a570aefe3551303ba0995db281826e30c55cc79596",
@@ -1575,7 +1575,7 @@
         {
             "id": "le_24a04b952069bab1730c8c79",
             "french": "DeadSpine",
-            "translation": "DeadSpine",
+            "translation": "DEADSPINE",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "24a04b952069bab1730c8c79a5fd6faf9cb720b86586479642b82ad002ac9384",
@@ -1585,7 +1585,7 @@
         {
             "id": "le_e7116301563bc98658305edb",
             "french": "Cocatrice",
-            "translation": "コカトリス",
+            "translation": "COCATRICE",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "e7116301563bc98658305edb709ed09ca63061cf42773c4927614c3f71d06463",
@@ -1595,7 +1595,7 @@
         {
             "id": "le_3742f754bb85d0b563205e7b",
             "french": "Smiler",
-            "translation": "Smiler",
+            "translation": "SMILER",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "3742f754bb85d0b563205e7b5e14f7fcb3246df0ff14228c235b94ce7cb7145c",
@@ -1615,7 +1615,7 @@
         {
             "id": "le_98a429212bbe68bfc89cdc33",
             "french": "Sujet : DEADSPINE\nOrigine : Inconnue\nNiveau de danger : DEVOURER\n\nDeadSpine a été signalé pour la première fois dans une forêt dense après la disparition de plusieurs promeneurs.\nLa zone était particulièrement encombrée de bois mort, de troncs couchés et de branches sèches.\nD’après les premiers rapports, certains témoins auraient aperçu la créature sans comprendre immédiatement ce qu’ils regardaient. Les longues excroissances présentes dans son dos auraient été confondues avec des branches mortes dépassant entre les arbres.\nUne erreur qui leur a laissé très peu de temps pour réagir.\nLorsqu’il se déplace, ses excroissances produisent des craquements très proches de ceux du bois sec. Dans ce type d’environnement, il devient presque impossible de savoir si le bruit vient de la forêt… ou de lui.\nDeadSpine possède une vue anormalement développée et semble capable de repérer un mouvement à très longue distance, même à travers une végétation dense.\nEn revanche, plusieurs rapports de terrain indiquent qu’il serait complètement sourd.\nLe bruit ne semble donc pas être un problème.\nÊtre vu, en revanche, en est un.\nNote du personnel :\nDe nuit, ses yeux sont visibles bien avant le reste de son corps.\nSi deux lumières rouges vous observent entre les arbres, ne restez pas là pour vérifier ce que c’est.",
-            "translation": "件名：DEADSPINE\n出典：不明\n危険度：むさぼり食う\n\nDeadSpineは、数人のハイカーが行方不明になった後、鬱蒼とした森で初めて目撃された。\nその一帯は、特に枯れ木や倒木、乾いた枝で散乱していた。\n初期の報告によると、一部の目撃者はその生物を目撃したものの、それが何であるかをすぐには理解できなかったという。その背中にあった長い突起物は、木々の間から突き出ている枯れ枝と見間違えられたようだ。\nこのミスにより、彼らには対応する時間がほとんど残されていなかった。\nそれが動くとき、その突起部分から、乾いた木が軋む音とよく似たきしむ音が響く。このような環境では、その音が森から聞こえてくるものなのか……それとも彼自身からなのか、見分けることはほぼ不可能になる。\nDeadSpineは並外れて鋭い視力を持ち、密生した植生越しであっても、非常に遠距離からの動きを察知できるようだ。\n一方、現場からの複数の報告によると、彼は完全に耳が聞こえないらしい。\nしたがって、騒音は問題ではないようです。\n一方、人に見られることは、その一つである。\n担当者注：\n夜になると、彼の体は他の部分よりもずっと早く、その目が目につく。\nもし木々の間から2つの赤い光がこちらを見つめているのを見かけたら、それが何なのか確かめようとそこに立ち止まらないでください。",
+            "translation": "件名：DEADSPINE\n出典：不明\n危険度：DEVOURER\n\nDEADSPINEは、数名のハイカーが行方不明となった事件の後、鬱蒼とした森で初めて目撃された。\nその一帯には、枯れ木や倒木、乾燥した枝が散乱していた。\n初期の報告によると、一部の目撃者はその生物を目撃したものの、それが何であるかをすぐには理解できなかったという。\n背中から伸びる長大な骨格は周囲の木々から突き出た枯れ枝と似ており、自然物の一部として誤認していたという。\nその誤認によって、彼らには反応する時間はほとんど残されていなかった。\n\nDEADSPINEが移動する際、乾燥した木の枝が軋むのと良く似た、骨の軋む音が響く。\n枯れ木の多い森林環境では、この音が周囲の木々から生じたものなのか、それともDEADSPINEが発しているものなのかを判別することは困難であった。\n\nDEADSPINEは並外れて鋭い視力を持ち、密集した植生越しでも非常に遠距離から対象の動きを検知できる。\n一方で、いくつかの現場報告では、完全に耳が聞こえない可能性があると示されている。\nこちらが物音を立ててしまったとしても大きな問題にはならないようだ。\nしかし、依然として視認されることは問題である。\n\n担当者注：\n夜間において、DEADSPINEのその光る目は胴体などの部位よりも先に視認されます。\nもし木々の間から2つの赤い光がこちらを見つめているのを見かけたら、正体を確かめるためにその場へ留まってはいけません。",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "98a429212bbe68bfc89cdc334eb762e6fdfe7caa8e055c7906bd08a69fe62e43",
@@ -2325,7 +2325,7 @@
         {
             "id": "le_e244b45a5b6866852b9c303b",
             "french": "Sujet : LES ENFANTS DE LA LUNE\nOrigine : Inconnue\nNiveau de danger : DEVOURER\n\nLes Enfants de la Lune ont été signalés après la disparition d’une équipe envoyée inspecter une propriété abandonnée.\n\nLa lune semble dicter leur comportement.\nLa lune violette accompagne généralement les premières manifestations.\nLes fantômes restent invisibles et aucun contact mortel n’a été rapporté durant cette période. Ils continuent cependant de se déplacer.\n\nSous la lune normale, ils errent lentement et poursuivent les personnes qu’ils aperçoivent.\n\nLa lune rouge déclenche une chasse beaucoup plus agressive : les entités retrouvent leurs cibles même lorsqu’elles se cachent.\n\nLa lune verte exige le silence. Les bruits attirent les fantômes, qui fouillent ensuite les environs de leur provenance.\n\nSous la lune ambre, ils poursuivent les personnes en mouvement. Un employé a survécu en restant immobile contre un mur. L’apparition s’est arrêtée devant lui, puis s’est détournée lorsque son collègue a pris la fuite.\n\nLa lune bleue permet de les arrêter en les regardant. Les témoins précisent qu’ils reprennent leur approche dès que l’attention se porte ailleurs.\n\nEntre chaque lune, la lumière disparaît et les fantômes s’effacent momentanément. Cette accalmie permet de changer de position. Elle ne dure jamais longtemps.\n\nAucun survivant n’a été recensé après un contact direct.\n\nNote du personnel :\nL’étude des lunes a nécessité plusieurs stagiaires. Aucun n’est revenu, mais leurs transmissions ont permis de terminer ce rapport.\nL’opération est donc considérée comme un succès.",
-            "translation": "件名：月の子供たち\n出典：不明\n危険度：DEVOURER\n\n廃屋を調査するために派遣されたチームが行方不明になった後、「月の子供たち」の目撃情報が寄せられた。\n\n月が彼らの行動を左右しているようだ。\n最初の症状が現れる際には、たいてい紫色の月が伴います。\n幽霊たちは依然として姿を見せず、この期間中に致命的な接触が報告されたことはない。しかし、彼らは依然として動き回っている。\n\n普通の月の下で、彼らはゆっくりとさまよい、目についた人々を追いかける。\n\n赤い月が現れると、狩りははるかに攻撃的になる。敵は、標的が隠れていても見つけ出すのだ。\n\n緑の月は静寂を求める。物音は幽霊を引き寄せ、幽霊たちはその音がした場所の周辺をくまなく探り回るのだ。\n\n琥珀色の月明かりの下、彼らは動き回る人々を追いかけていた。ある従業員は、壁に寄りかかってじっと動かないことで生き延びた。その怪物は彼の前に立ち止まったが、同僚が逃げ出したのを見て、背を向けて去っていった。\n\n青い月を見れば、彼らを止めることができます。目撃者によると、注意が他へ向けられるやいなや、彼らは再び近づいてくるそうです。\n\n月と月の間の期間、光は消え、幽霊たちも一時的に姿を消す。この一息つく間に、位置を変えることができる。しかし、その時間は決して長くは続かない。\n\n直接接触した後、生存者は確認されなかった。\n\nスタッフからの注記：\n月の調査には、数名の研修生が必要でした。誰も戻ってきませんでしたが、彼らからの通信のおかげで、この報告書を完成させることができました。\nしたがって、この作戦は成功したと見なされている。",
+            "translation": "件名：月の子供たち\n出典：不明\n危険度：DEVOURER\n\n廃屋調査チームの消息不明報告を受け、現地周辺において「THE CHILDREN OF THE MOON」の目撃情報が寄せられた\n\n調査の結果、彼らの行動は月の発光色と密接に関連している可能性が高いと判明した。\n対象が初めて確認される際、多くの場合「紫色の月」が出現していることが報告される。\n彼らは姿を見せず、この期間中に致命的な接触が報告されたことはない。しかし、彼らは依然として動き回っている。\n\n「水色の月」が現れている時、彼らはゆっくりと彷徨い、目についた人々を追跡する。\n\n「赤い月」が現れると、彼らは攻撃的な狩りを始める。たとえ標的が隠れていても、見つけ出して襲い掛かる。\n\n「緑の月」は静寂を求める。物音は彼らを引き寄せ、彼らはその音がした場所の周辺を隈なく探りまわる。\n\n「黄色の月」が現れている間、彼らは動き回る人々を追いかけていた。ある従業員はじっと動かずにいることで生き延びた。\n彼らは従業員の至近距離まで接近したものの、背を向けて去っていった。\n\n「青い月」が現れている時、彼らに視線を向けることで動きを止めることが出来る。視線を外すや否や、彼らは再び行動を開始する。\n\n月と月の間の期間には、一時的に月の光が消失し彼らの姿も確認されなくなることが報告されている。\n調査員が行動できる数少ない安全な時間ではあるが、決して長くは続かない。\n\n彼らとの直接的な接触後、生存が確認された事例は現在までに報告されていない。\n\nスタッフからの注記：\nこれらの調査にあたり、複数名の研修生を現場に派遣しました。\n誰一人として帰ってきませんでしたが、彼らからの通信のおかげでこの報告書を完成させることができました。\nしたがって、この調査は成功したと見なされます。",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "e244b45a5b6866852b9c303bb50ed2735a5ed828a7b42da75ada7afa64f4ec1e",
@@ -2845,7 +2845,7 @@
         {
             "id": "le_4a1ea7c347c281cd52fd1274",
             "french": "Sujet:  The Unwatched\nOrigine : Manoir non répertorié\nNiveau de danger: DEVOURER\n\nLors d'une mission de récupération, une équipe de Vestige Corporation découvrit un ancien manoir qui ne figurait sur aucune carte.\n\nParmi les objets présents se trouvaient plusieurs mannequins articulés en bois. Malgré les avertissements retrouvés dans les lieux, les employés décidèrent d'en rapporter un exemplaire pour étude.\n\nQuelques jours après son arrivée, le mannequin disparut de sa salle de stockage. Il fut retrouvé à l'extérieur du bâtiment, immobile, entouré des corps de plusieurs stagiaires.\n\nL'objet fut replacé dans une pièce verrouillée, sous surveillance permanente. Le lendemain matin, la pièce était de nouveau vide.\n\nDepuis cet incident, plusieurs mannequins identiques ont été aperçus dans les installations de la société. Leur provenance demeure inconnue.\n\nNote interne : La direction rappelle qu'aucun élément ne permet d'établir un lien entre ces événements et le personnel décédé.",
-            "translation": "トピック： The Unwatched\n出典：未登録の邸宅\n危険度：DEVOURER\n\n回収ミッション中、ヴェスティジ・コーポレーションのチームは、どの地図にも記載されていない古い邸宅を発見した。\n\nその場には、いくつかの木製の可動式マネキンが置かれていた。現場で見つかった警告にもかかわらず、従業員たちは調査のためにそのうちの1体を持ち帰ることにした。\n\n到着から数日後、マネキンは保管室から姿を消した。建物外で、数人の実習生の遺体に囲まれたまま、動かずに横たわっているのが発見された。\n\nそのアイテムは、常時監視下の施錠された部屋に戻された。翌朝、その部屋は再び空になっていた。\n\nこの事件以来、同社の施設内で、同じ姿のマネキンが数体目撃されている。その出所は依然として不明である。\n\n内部メモ：経営陣は、これらの出来事と亡くなった従業員との間に何らかの関連性を示す証拠は一切ないことを改めて強調します。",
+            "translation": "トピック： The Unwatched\n出典：未登録の邸宅\n危険度：DEVOURER\n\n回収任務の最中、ヴェスティジ・コーポレーションのチームは、どの地図にも記載されていない古い邸宅を発見した。\n\n邸宅内には木製の可動式マネキンが数体置かれていた。\n警告にも関わらず、従業員たちはそのうちの1体を回収することにした。\n\nマネキンが施設に到着してから数日後、それは保管室から姿を消した。\n建物の外で、数人の実習生の遺体に囲まれた状態で動かずに横たわっているのが発見された。\n\nマネキンは、常時監視下の施錠された部屋に収容された。翌朝、その部屋は再び空になっていた。\n\nこの事件以来、同社の施設内では同じ姿をしたマネキンが複数目撃されている。その出所はいまだに判明していない。\n\n内部メモ：経営陣はこれらの出来事と死亡した従業員との間に、何らかの関連性を示す証拠は一切ないことを改めて強調します。",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "4a1ea7c347c281cd52fd1274ba110d77109d1270c04a10f1e017a32c667f85e7",
@@ -3005,7 +3005,7 @@
         {
             "id": "le_81b76f76853e27256240e36e",
             "french": "Children of the Moon",
-            "translation": "月の子供たち",
+            "translation": "THE CHILDREN OF THE MOON",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "81b76f76853e27256240e36e5e3167356c5fc7c75a0ce88b0561da5e22344769",
@@ -3015,7 +3015,7 @@
         {
             "id": "le_8a65e0255a96b48b888af0dd",
             "french": " Lilfy",
-            "translation": " Lilfy",
+            "translation": " LILFY",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "8a65e0255a96b48b888af0dd52d5b0f190f649a33835f574af825d8a6164f344",
@@ -3025,7 +3025,7 @@
         {
             "id": "le_c25366b1199f5ea1b0a3c2dc",
             "french": "The Unwatched",
-            "translation": "『ザ・アンウォッチド』",
+            "translation": "THE Unwatched",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "c25366b1199f5ea1b0a3c2dc622b02af696d3a225805f695279ed9df456e8fe6",
@@ -3645,7 +3645,7 @@
         {
             "id": "le_47b15010ccb454c0cce6be19",
             "french": "Temps",
-            "translation": "天気",
+            "translation": "TIME",
             "context": "ReadyGameManager.texteTemps",
             "status": "translated",
             "sourceHash": "47b15010ccb454c0cce6be19d03a3b29554d7c952380a0fb1dd41f10b72b20ed",
@@ -3925,7 +3925,7 @@
         {
             "id": "le_a9bffae5331e07640fbcbe45",
             "french": "Hollow Mother",
-            "translation": "ホロウ・マザー",
+            "translation": "HOLLOW MOTHER",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "a9bffae5331e07640fbcbe4506d024766e4a33a0b850ef36ee7514f11f46dd04",
@@ -3965,7 +3965,7 @@
         {
             "id": "le_c38df3295d3026baa20da266",
             "french": "PanPan",
-            "translation": "PanPan",
+            "translation": "PANPAN",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "c38df3295d3026baa20da266ef6835d73961d376fff017ba2fc727635ca37c73",
@@ -3975,7 +3975,7 @@
         {
             "id": "le_8266f332bd1ee437321053b1",
             "french": "Sujet : GOBBLE & GULP\nOrigine : Borne d’arcade / Fabricant inconnu\nNiveau de danger : DEVOURER\n\nGobble & Gulp étaient les deux personnages d’une borne d’arcade retrouvée dans la réserve d’une salle de jeux fermée depuis plusieurs années. Le principe était simple : parcourir un labyrinthe et manger tout ce qui se trouvait à l’écran. Aucun bouton ne permettait de les arrêter. Le propriétaire avait collé une étiquette « C’EST NORMAL » à côté du monnayeur.\n\nLors des premières parties de test, les deux personnages se déplaçaient lentement. Ils accéléraient ensuite jusqu’à rendre le jeu pratiquement impossible. Plusieurs personnes ont remarqué que leurs dents devenaient de plus en plus détaillées à chaque niveau.\n\nUn technicien a ouvert la borne pour examiner la carte électronique. Celle-ci a explosé, libérant les deux créatures dans la pièce. Le technicien n’a pas survécu. La dernière inscription visible sur l’écran était « MERCI D’AVOIR JOUÉ ».\n\nDepuis leur sortie de la borne, ils continuent de parcourir les lieux sans s’arrêter. Leur vitesse augmente à mesure qu’ils restent actifs. Ils semblent toujours respecter les murs, ce qui constitue actuellement le seul élément rassurant du dossier.\n\nNote du personnel :\nLe portefeuille du technicien a survécu à l’explosion.\nSon contenu a servi à rembourser la borne.",
-            "translation": "トピック：GOBBLE & GULP\n出典：アーケード筐体／メーカー不明\n危険度：DEVOURER\n\n「Gobble & Gulp」は、数年前から閉鎖されていたゲームセンターの倉庫で発見されたアーケードゲームの2人のキャラクターでした。ゲームの仕組みは単純で、迷路を進みながら画面上に表示されるものをすべて食べ尽くすというものでした。 彼らを止めるためのボタンは一切ありませんでした。オーナーはコイン投入口の横に「これは正常です」というラベルを貼っていました。\n\n初期のテストプレイでは、2人のキャラクターの動きは遅かった。その後、速度が上がり続け、最終的にはゲームをプレイすることがほぼ不可能になるほどだった。また、レベルが上がるごとにキャラクターの歯のディテールが徐々に細かくなっていくことに気づいた人もいた。\n\n技術者が端末を開けて電子基板を点検したところ、基板が爆発し、2体のクリーチャーが部屋の中に解き放たれた。技術者は命を落とした。画面に最後に表示されていた文字は「プレイしていただきありがとうございました」だった。\n\nターミナルから出現して以来、彼らは止まることなくその場所を動き回っている。活動時間が長くなるにつれて、その速度は増していく。彼らは常に壁を避けているようであり、それが現時点でこの事件に関する唯一の安心材料となっている。\n\nスタッフ注：\n技術者の財布は爆発を免れた。\nその内容は、端末の代金を返済するために使用されました。",
+            "translation": "トピック：GOBBLE & GULP\n出典：アーケード筐体／メーカー不明\n危険度：DEVOURER\n\n「GOBBLE & GULP」は、数年前に閉鎖されたゲームセンターの倉庫で発見されたアーケードゲームに登場する2体のキャラクターだった。\nゲームのルールは単純で、迷路を進みながら画面上に表示されたものをすべて食べ尽くすというものだ。\n彼らを止めるためのボタンは一切存在せず、オーナーはコイン投入口の横に「THIS IS NORMAL」と書かれたラベルを貼っていた。\n\nゲームの初期段階では、2体のキャラクターの動きは遅かった。しかしその速度は徐々に上昇し、最終的にはゲームのプレイがほぼ不可能になるほどだった。\nまた、レベルが上がるにつれて、キャラクターの歯の形状が少しずつ細かくなっていくことに気づいたプレイヤーもいた。\n\n技術者が筐体を開けて内部の電子基板を点検したところ、基板が爆発し、2体のクリーチャーが部屋の中に解き放たれた。技術者は命を落とした。\n技術者は命を落とした。画面に最後に表示されていたメッセージは「THANK YOU FOR PLAYING」だった。\n\n筐体から出現して以来、彼らは休むことなく周囲を動き回っている。\n活動を続ける時間が長くなるほど、その速度は増していく。\n彼らは常に壁を避けているようであり、それが現時点でこの事件に関する唯一の安心材料となっている。\n\nスタッフ注：\n技術者の財布は無事でした。\nその中身は、筐体の弁償に充てられました。",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "8266f332bd1ee437321053b1676b77f9f162399acec50162c6f280ab8445c6d6",
@@ -3985,7 +3985,7 @@
         {
             "id": "le_a9692dedb13c7c5eac439259",
             "french": "Gobble & Gulp",
-            "translation": "Gobble & Gulp",
+            "translation": "GOBBLE & GULP",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "a9692dedb13c7c5eac439259d836dbbab97fecb2b9bb59afeaed9dab97e37c3b",
@@ -4095,7 +4095,7 @@
         {
             "id": "le_39dc7ad01226e7ccb99e1b16",
             "french": "Vos Storage Box gagnent 1 emplacement pour toute la manche. Tout le monde peut utiliser cette place. Cumulable avec Logistique avancee : jusqu'a 5 petits objets.",
-            "translation": "「ストレージボックス」の空きスロットが、そのラウンド中1つ増えます。誰でもこのスロットを使用できます。「高度な物流」との併用が可能で、最大5つの小型アイテムを収納できます。",
+            "translation": "「回収ボックス」の空きスロットが、そのラウンド中1つ増えます。誰でもこのスロットを使用できます。「高度な物流」との併用が可能で、最大5つの小型アイテムを収納できます。",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "39dc7ad01226e7ccb99e1b1600e6dc0593b2e14c135674ce229bc95a3ca140b1",
@@ -4125,7 +4125,7 @@
         {
             "id": "le_362b122fe191848b3b597fdf",
             "french": "Les trois zones vertes du mini-jeu Breaker couvrent presque la moitie du cercle. Le bonus s'applique uniquement lorsque vous utilisez la bombe.",
-            "translation": "ミニゲーム「Breaker」の3つの緑色のエリアは、円のほぼ半分を覆っています。ボーナスは、爆弾を使用した場合にのみ適用されます。",
+            "translation": "「Breaker」のスキルチェックにおいて、\nOKエリアが円の半分近くを覆うようになる。\n効果はBreakerを使用した場合にのみ適用\nされます。",
             "context": "Dictionnaire FR/EN",
             "status": "translated",
             "sourceHash": "362b122fe191848b3b597fdf1c117393bc9e072f98d0c18fa64cf0493b90a0f8",
